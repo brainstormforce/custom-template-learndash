@@ -4,7 +4,7 @@
 
 Custom Template for LearnDash is a WordPress plugin by Brainstorm Force. Replace default LearnDash course template for non-enrolled students with a custom page-builder template.
 
-- **Version:** 1.0.7
+- **Version:** 1.0.8
 - **Text Domain:** custom-template-learndash
 - **Main File:** custom-template-learndash.php
 - **Requires:** WordPress, PHP 5.6+

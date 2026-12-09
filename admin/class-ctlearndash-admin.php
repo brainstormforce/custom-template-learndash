@@ -57,7 +57,6 @@ if ( ! class_exists( 'CTLearnDash_Admin' ) ) {
 			// Actions.
 			add_filter( 'fl_builder_post_types', array( $this, 'bb_builder_compatibility' ), 10, 1 );
 			add_filter( 'learndash_post_args', array( $this, 'course_settings_fields' ) );
-			add_action( 'save_post', array( $this, 'save_course_landing_page' ) );
 		}
 
 		/**
@@ -305,19 +304,6 @@ if ( ! class_exists( 'CTLearnDash_Admin' ) ) {
 			$value[] = 'ld-custom-template';
 
 			return $value;
-		}
-
-		/**
-		 * Save Course Landing Page Id.
-		 *
-		 * @param  int $post_id Current Post id.
-		 * @return void
-		 */
-		public function save_course_landing_page( $post_id ) {
-
-			$landing_page_id = ( isset( $_POST['course_template'] ) ) ? absint( $_POST['course_template'] ) : ''; //phpcs:ignore WordPress.CSRF.NonceVerification.NoNonceVerification
-
-			update_post_meta( $post_id, 'course_template', $landing_page_id );
 		}
 	}
 }
