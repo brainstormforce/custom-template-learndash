@@ -3,8 +3,8 @@
 **Tags:** liftlms, course, page-buider, beaver builder, elementor, visual composer  
 **Requires at least:** 4.4  
 **Requires PHP:** 5.3  
-**Tested up to:** 7.1  
-**Stable tag:** 1.0.7  
+**Tested up to:** 7.2  
+**Stable tag:** 1.0.8  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -41,6 +41,10 @@ This plugin currently works best with the <a href="https://wpastra.com/?utm_sour
 5. For enrolled students, the normal course page appears.
 
 ## Changelog ##
+
+### 1.0.8  ###
+- Improvement: Compatibility with WordPress 7.2.
+- Fix: An empty `course_template` custom field was added to posts, pages, courses and other content whenever they were saved.
 
 ### 1.0.7  ###
 - Fix: Updated Readme file.

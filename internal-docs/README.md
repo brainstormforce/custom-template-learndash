@@ -7,7 +7,7 @@
 | Key | Value |
 |-----|-------|
 | **Plugin Name** | Custom Template for LearnDash |
-| **Version** | 1.0.7 |
+| **Version** | 1.0.8 |
 | **Text Domain** | custom-template-learndash |
 | **Main File** | `custom-template-learndash.php` |
 | **PHP Files** | 4 |
